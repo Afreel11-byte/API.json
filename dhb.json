@@ -1,0 +1,205 @@
+
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Hoodie Basic Black",
+      "price": 150000,
+      "category": "Basic",
+      "description": "Hoodie hitam polos dengan desain simpel dan nyaman digunakan.",
+      "stock": 25,
+      "rating": 4.8,
+      "image": "https://placehold.co/400x400?text=Basic+Black"
+    },
+    {
+      "id": 2,
+      "name": "Hoodie Oversize Grey",
+      "price": 185000,
+      "category": "Oversize",
+      "description": "Hoodie oversize berwarna abu-abu dengan gaya kasual.",
+      "stock": 18,
+      "rating": 4.7,
+      "image": "https://placehold.co/400x400?text=Oversize+Grey"
+    },
+    {
+      "id": 3,
+      "name": "Hoodie Streetwear",
+      "price": 220000,
+      "category": "Streetwear",
+      "description": "Hoodie bergaya streetwear yang cocok untuk aktivitas sehari-hari.",
+      "stock": 15,
+      "rating": 4.9,
+      "image": "https://placehold.co/400x400?text=Streetwear"
+    },
+    {
+      "id": 4,
+      "name": "Hoodie Cream Basic",
+      "price": 160000,
+      "category": "Basic",
+      "description": "Hoodie warna cream dengan tampilan bersih dan elegan.",
+      "stock": 30,
+      "rating": 4.6,
+      "image": "https://placehold.co/400x400?text=Cream+Basic"
+    },
+    {
+      "id": 5,
+      "name": "Hoodie Navy Blue",
+      "price": 175000,
+      "category": "Basic",
+      "description": "Hoodie biru navy yang memberikan kesan simpel dan modern.",
+      "stock": 20,
+      "rating": 4.7,
+      "image": "https://placehold.co/400x400?text=Navy+Blue"
+    },
+    {
+      "id": 6,
+      "name": "Hoodie Zipper Black",
+      "price": 210000,
+      "category": "Zipper",
+      "description": "Hoodie hitam dengan resleting depan yang praktis.",
+      "stock": 12,
+      "rating": 4.8,
+      "image": "https://placehold.co/400x400?text=Zipper+Black"
+    },
+    {
+      "id": 7,
+      "name": "Hoodie Vintage Brown",
+      "price": 195000,
+      "category": "Vintage",
+      "description": "Hoodie cokelat dengan nuansa vintage yang menarik.",
+      "stock": 17,
+      "rating": 4.5,
+      "image": "https://placehold.co/400x400?text=Vintage+Brown"
+    },
+    {
+      "id": 8,
+      "name": "Hoodie Graphic White",
+      "price": 200000,
+      "category": "Graphic",
+      "description": "Hoodie putih dengan desain grafis yang unik.",
+      "stock": 22,
+      "rating": 4.8,
+      "image": "https://placehold.co/400x400?text=Graphic+White"
+    },
+    {
+      "id": 9,
+      "name": "Hoodie Oversize Beige",
+      "price": 190000,
+      "category": "Oversize",
+      "description": "Hoodie beige dengan potongan longgar dan nyaman.",
+      "stock": 14,
+      "rating": 4.6,
+      "image": "https://placehold.co/400x400?text=Oversize+Beige"
+    },
+    {
+      "id": 10,
+      "name": "Hoodie Sport Grey",
+      "price": 180000,
+      "category": "Sport",
+      "description": "Hoodie sporty berbahan nyaman untuk kegiatan santai.",
+      "stock": 19,
+      "rating": 4.7,
+      "image": "https://placehold.co/400x400?text=Sport+Grey"
+    },
+    {
+      "id": 11,
+      "name": "Hoodie Dark Green",
+      "price": 170000,
+      "category": "Basic",
+      "description": "Hoodie hijau gelap dengan tampilan minimalis.",
+      "stock": 24,
+      "rating": 4.5,
+      "image": "https://placehold.co/400x400?text=Dark+Green"
+    },
+    {
+      "id": 12,
+      "name": "Hoodie Flame Graphic",
+      "price": 230000,
+      "category": "Graphic",
+      "description": "Hoodie dengan motif api yang cocok untuk gaya streetwear.",
+      "stock": 10,
+      "rating": 4.9,
+      "image": "https://placehold.co/400x400?text=Flame+Graphic"
+    },
+    {
+      "id": 13,
+      "name": "Hoodie Zipper Grey",
+      "price": 215000,
+      "category": "Zipper",
+      "description": "Hoodie abu-abu dengan model zipper yang fleksibel.",
+      "stock": 16,
+      "rating": 4.7,
+      "image": "https://placehold.co/400x400?text=Zipper+Grey"
+    },
+    {
+      "id": 14,
+      "name": "Hoodie Pastel Pink",
+      "price": 165000,
+      "category": "Basic",
+      "description": "Hoodie pink pastel dengan warna lembut dan menarik.",
+      "stock": 21,
+      "rating": 4.6,
+      "image": "https://placehold.co/400x400?text=Pastel+Pink"
+    },
+    {
+      "id": 15,
+      "name": "Hoodie Japanese Style",
+      "price": 245000,
+      "category": "Streetwear",
+      "description": "Hoodie dengan inspirasi desain Jepang yang khas.",
+      "stock": 9,
+      "rating": 4.9,
+      "image": "https://placehold.co/400x400?text=Japanese+Style"
+    },
+    {
+      "id": 16,
+      "name": "Hoodie Maroon Classic",
+      "price": 180000,
+      "category": "Classic",
+      "description": "Hoodie maroon dengan desain klasik dan mudah dipadukan.",
+      "stock": 20,
+      "rating": 4.5,
+      "image": "https://placehold.co/400x400?text=Maroon+Classic"
+    },
+    {
+      "id": 17,
+      "name": "Hoodie Minimalist Cream",
+      "price": 190000,
+      "category": "Minimalist",
+      "description": "Hoodie cream dengan desain minimalis dan modern.",
+      "stock": 13,
+      "rating": 4.8,
+      "image": "https://placehold.co/400x400?text=Minimalist+Cream"
+    },
+    {
+      "id": 18,
+      "name": "Hoodie Graphic Black",
+      "price": 225000,
+      "category": "Graphic",
+      "description": "Hoodie hitam dengan gambar grafis yang keren.",
+      "stock": 11,
+      "rating": 4.7,
+      "image": "https://placehold.co/400x400?text=Graphic+Black"
+    },
+    {
+      "id": 19,
+      "name": "Hoodie Oversize Navy",
+      "price": 205000,
+      "category": "Oversize",
+      "description": "Hoodie navy dengan potongan oversize yang stylish.",
+      "stock": 18,
+      "rating": 4.6,
+      "image": "https://placehold.co/400x400?text=Oversize+Navy"
+    },
+    {
+      "id": 20,
+      "name": "Hoodie Premium Black",
+      "price": 280000,
+      "category": "Premium",
+      "description": "Hoodie premium dengan bahan tebal dan nyaman dipakai.",
+      "stock": 8,
+      "rating": 5.0,
+      "image": "https://placehold.co/400x400?text=Premium+Black"
+    }
+  ]
+}
